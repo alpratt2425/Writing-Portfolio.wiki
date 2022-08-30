@@ -1,3 +1,6 @@
+
+**These instructions, Postman Collection, links, and infographics were created as a sample technical writing document. It is in no way intended to demonstrate a true process or violate any copyrights or protected proprietary information.**
+
 <br /> 
 
 This guideline provides instructions for publishing an API to a gateway using Postman. 
@@ -43,11 +46,11 @@ This guideline provides instructions for publishing an API to a gateway using Po
 
    3. Click _Submit_
 
-**b.** Copy the publishing credentials and save them in a secure place for future use. 
-   1. Click the copy button. 
-      * This copies the client ID and secret for both PROD and PreProd environments. 
-      * Once you close the Credentials box, you will not be able to view the client secret. **Ensure that it is saved before exiting**. 
-      * If the secret is lost, a new one will need to be generated.
+**b.** Click the copy button and save the publishing credentials in a secure place for future use. 
+
+   * This copies the client ID and secret for both PROD and PreProd environments. 
+   * Once you close the Credentials box, you will not be able to view the client secret. **Ensure that it is saved before exiting**. 
+   * If the secret is lost, a new one will need to be generated.
   
 ### Move to Step 3 to obtain a token
 
@@ -66,12 +69,17 @@ This guideline provides instructions for publishing an API to a gateway using Po
 
 **b.** Enter the client ID and secret, obtained in Step 2, on the _Headers_ tab.
 
-**c.** Enter the environment in the Request URL. Select either _PROD_ or _PreProd_.
+<img src="https://user-images.githubusercontent.com/112105251/187543502-3c0d8332-6b30-44d0-a4cd-674e9481e0cf.png" width="1050" height="400"> <br />
+_figure 1_ <br /><br />
+
+**c.** Replace "my_variable" with the environment in the Request URL. Select either _PROD_ or _PreProd_.
 
 **d.** Click _Send_ to generate the token. 
-       
-**e.** Open the _Auth_ tab and copy the token.  
-
+      
+**e.** Open the _Auth_ tab and copy the token. 
+ 
+<img src="https://user-images.githubusercontent.com/112105251/187543505-5340278b-6b26-408b-bdbd-c645ebda96dd.png" width="1050" height="400"> <br />
+_figure 2_ <br /><br />
 
 ### Move to Step 3 to Publish the API 
 
@@ -87,10 +95,14 @@ This guideline provides instructions for publishing an API to a gateway using Po
 ### Publish the API 
 **a.** Open the _Publish_ request and on the _Auth_ tab, paste that token after the word "bearer".
 
+<img src="https://user-images.githubusercontent.com/112105251/187543504-6a426a75-ab4f-4986-80a1-a23240e57eb5.png" width="1200" height="300"><br /> 
+_figure 3_ <br /> <br /> 
+
 **b.** Enter the client ID and secret, obtained in Step 2, on the _Headers_ tab.
 
 **c.** Enter the environment in the Request URL. Select either _PROD_ or _PreProd_.
-       * The environment should match what was used in Step 3.  
+
+   * The environment should match what was used in Step 3.  
 
 **b.** Enter the following information into the request body:
      
@@ -109,25 +121,76 @@ This guideline provides instructions for publishing an API to a gateway using Po
 || public |
 || third party | 
 
+<br /> 
 
+<img src="https://user-images.githubusercontent.com/112105251/187543503-f0381d56-869a-4b91-84b8-4b79d3dc0377.png" width="1100" height="350"> <br /> 
+_figure 4_ <br /> <br /> 
+
+
+</details> 
 
 
 ***
 
-</details> 
+### Related Documents
+<details>
+<summary> Click to view </summary>
+<br /> 
+
+### Documents
+
+   * [API Quality Guidelines]()
+   * [API Security Guidelines]() 
+   * [API Linter Guide]()
+
+
+</details>
+
+***
+
+### User Support
 
 <details>
-<summary> Step 1 -  </summary> 
+<summary> Click to view </summary>
+<br /> 
+
+### User Support
+
+All user support requests should be directed to: 
+
+**User support community channel:**
+
+**Website:**
+
+**Subject Matter Expert:**
+
+**Author:** ALPRATT2425
+
+### Important Links & Resources
+
+* [_Mock Request_ Postman Collection]()
+* [API Registration portal]()
+* 
+
+</details>
 
 
 ***
 
-</details> 
-
+### Version History 
 <details>
-<summary> Step 1 -  </summary> 
+<summary> Click to view </summary>
+<br /> 
 
+
+v.1 ALPRATT2425 8/25/22
+
+   * Initial version
+
+v.1.1 ALPRATT2425 8/27/22
+
+   * Step 2 - Updated Portal link with PROD URL.
+
+</details>
 
 ***
-
-</details> 
