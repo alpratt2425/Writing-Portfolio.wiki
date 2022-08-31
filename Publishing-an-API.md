@@ -5,6 +5,8 @@
 
 This guideline provides instructions for publishing an API to a gateway using Postman. 
 
+View how this process fits in the [API Lifecycle](https://github.com/alpratt2425/Writing-Portfolio/blob/main/API%20Lifecycle%20v.1.png). 
+
 ***
 ### Instructions
 
@@ -142,6 +144,7 @@ _figure 4_ <br /> <br />
    * [API Quality Guidelines]()
    * [API Security Guidelines]() 
    * [API Linter Guide]()
+   * [API Lifecycle Infographic](https://github.com/alpratt2425/Writing-Portfolio/blob/main/API%20Lifecycle%20v.1.png)
 
 
 </details>
@@ -168,9 +171,9 @@ All user support requests should be directed to:
 
 ### Important Links & Resources
 
-* [_Mock Request_ Postman Collection]()
+* [_Mock Request_ Postman Collection](https://github.com/alpratt2425/Writing-Portfolio/blob/main/Mock%20Collection.postman_collection.json)
 * [API Registration portal]()
-* 
+
 
 </details>
 
