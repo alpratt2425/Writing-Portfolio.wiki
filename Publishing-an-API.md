@@ -38,7 +38,7 @@ View how this process fits in the [API Lifecycle](https://github.com/alpratt2425
 <summary> Step 2 - Registering an API  </summary> 
 
 ### Register the API to receive publishing credentials.
-**a.** Register the API
+**a.** Register the API.
    1. Login into the [API Registration portal](). 
 
    2. Enter the following information into the respective fields:
@@ -46,12 +46,12 @@ View how this process fits in the [API Lifecycle](https://github.com/alpratt2425
       * BasePath
       * Description 
 
-   3. Click _Submit_
+   3. Click _Submit_.
 
-**b.** Click the copy button and save the publishing credentials in a secure place for future use. 
+**b.** Click the copy button, and save the publishing credentials in a secure place for future use. 
 
    * This copies the client ID and secret for both PROD and PreProd environments. 
-   * Once you close the Credentials box, you will not be able to view the client secret. **Ensure that it is saved before exiting**. 
+   * Once you close the _Credentials_ box, you will not be able to view the client secret. **Ensure that it is saved before exiting**. 
    * If the secret is lost, a new one will need to be generated.
   
 ### Move to Step 3 to obtain a token
@@ -119,9 +119,10 @@ _figure 3_ <br /> <br />
 
 | If the API is              | Then enter |
 |:---------------------------| :-----------------| 
-|| internal |
-|| public |
-|| third party | 
+|Restricted and accessed only by team members within the network | internal |
+|Restricted and accessed only by parties with a designated partnership  | third party | 
+|Open and externally available to the public <br /> | public |
+
 
 <br /> 
 
@@ -144,6 +145,10 @@ _figure 4_ <br /> <br />
    * [API Quality Guidelines]()
    * [API Security Guidelines]() 
    * [API Linter Guide]()
+   * [_Mock Request_ Postman Collection](https://github.com/alpratt2425/Writing-Portfolio/blob/main/Mock%20Collection.postman_collection.json)
+
+### Infographics   
+
    * [API Lifecycle Infographic](https://github.com/alpratt2425/Writing-Portfolio/blob/main/API%20Lifecycle%20v.1.png)
 
 
@@ -151,7 +156,7 @@ _figure 4_ <br /> <br />
 
 ***
 
-### User Support
+### User Support & Resources
 
 <details>
 <summary> Click to view </summary>
@@ -171,7 +176,6 @@ All user support requests should be directed to:
 
 ### Important Links & Resources
 
-* [_Mock Request_ Postman Collection](https://github.com/alpratt2425/Writing-Portfolio/blob/main/Mock%20Collection.postman_collection.json)
 * [API Registration portal]()
 
 
@@ -193,6 +197,10 @@ v.1 ALPRATT2425 8/25/22
 v.1.1 ALPRATT2425 8/27/22
 
    * Step 2 - Updated Portal link with PROD URL.
+
+v.1.2 ALPRATT2425 8/31/22
+
+   * Added link to infographic 
 
 </details>
 
