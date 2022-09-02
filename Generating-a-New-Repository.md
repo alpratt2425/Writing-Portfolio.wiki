@@ -35,17 +35,17 @@ See [Create a New Repository on GitHub](https://help.github.com/articles/create-
 
 **b.**  Click the _New_ button.
 
-**c.** Fill out the following information:
+**c.** Select a repository name that reflects the open API. See _figure 1_ below.
 
-   * 
-   * 
-   * 
+**d.** Chose _Public_ for the repository type to provide access to others.
+
+**e.** Check the box to _Add a README file_ to add a description of the open API and other user information.
+
+**f.** Click the _Create Repository_ button.  
 
 <br /> 
 
 _figure 1_  <br /> <br /> 
-
-**d.** Click on the _Create New Repository_ button.  
 
 ### Move to **Step C** to initialize project
 
@@ -87,7 +87,7 @@ _figure 1_  <br /> <br />
 
 <br />
 
-### c. Initialize Project (?10)
+### c. Initialize open API project. (?10)
 
    1.
    2. 
@@ -100,13 +100,18 @@ _figure 1_  <br /> <br />
 
    * Remove "npx" if you installed globally. 
 
-<br /><br />
+<br />
+
+
+***
 
 <details>
 
 <summary> Questions for subject matter expert </summary> 
 
-Draft v.1 Questions: 
+<br /> 
+
+### Draft v.1 Questions: 
 
 ?1 & ?2 - If it is not installed globally, how is it installed? Locally? Where is it installed - the Node.js? Are there any benefits or risks to the install location? 
 
@@ -116,15 +121,15 @@ Draft v.1 Questions:
 
 ?6 - Are there more questions other than new or previous definition? If so, what are they and how do I answer them? 
 
-?7 - What is the migration tool? How do you use it? Where is it located? Feels like there are steps missing. Are there steps? Or do you simply run the file in the root folder and then manually migrate in the transformer folder. 
+?7 - What is the migration tool? How do you use it? Where is it located? Feels like there are steps missing - or is step 2 and 3 the migration? 
 
 ?8 - How do you run this in the "root" folder? How do you get to the root folder? Is this the migration process noted in Step 1? Is there a link missing?  I would like a screenshot and more steps. 
 
 ?9 - Where is the "transformer" folder located? Are there steps missing?  I would like a screenshot and further details. 
 
-?10 - After you have created a new Git Repo or upgraded the previous definition, then what? Missing next steps. 
+?10 - After you have created a new Git Repo or upgraded the previous definition, then what? Missing next steps. Need screenshots and details. 
 
-?11 - Writer says he will use this in an example. It doesn't appear that any example was given. What is this an example of?  Writer didn't explain any steps in the example or provide a screenshot / diagram/ infographic. 
+?11 - Writer says he will use this as an example. It doesn't appear that any example was given. What is this an example of?  Writer didn't explain any steps or provide any context in the example. Needs a screenshot/ diagram/ infographic. 
 
 ?12 - I don't feel like this title is accurate. It is only one component of this set of instructions. I feel like _Setting up an Open API Definition_ or _Initializing a New Open API Project_ would be a better fit. 
 
