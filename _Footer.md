@@ -1,0 +1,1 @@
+To contact the Writing Portfolio owner, reach out on [LinkedIn](https://www.linkedin.com/in/amberpratt/)
