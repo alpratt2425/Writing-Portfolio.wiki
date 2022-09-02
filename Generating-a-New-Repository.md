@@ -35,7 +35,7 @@ See [Create a New Repository on GitHub](https://help.github.com/articles/create-
 
 **b.**  Click the _New_ button.
 
-**c.** Select a repository name that reflects the open API. See _figure 1_ below.
+**c.** Select a repository name that reflects the open API (See _figure 1_ below).
 
 **d.** Chose _Public_ for the repository type to provide access to others.
 
@@ -43,7 +43,7 @@ See [Create a New Repository on GitHub](https://help.github.com/articles/create-
 
 **f.** Click the _Create Repository_ button.  
 
-<br /> 
+![New Git Repo](https://user-images.githubusercontent.com/112105251/188033736-e519f3e5-223b-45fc-874b-f4da8added28.png)<br /> 
 
 _figure 1_  <br /> <br /> 
 
