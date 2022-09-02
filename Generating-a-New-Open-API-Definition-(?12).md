@@ -1,5 +1,5 @@
 <br /> 
-These instructions provide steps to create a new repository for your open API. (?12)
+These instructions provide steps for creating an open API definition, including repository set up and project initialization. 
 
 *** 
 
@@ -9,7 +9,7 @@ These instructions provide steps to create a new repository for your open API. (
 
 <br />
 
-### Generate a new Open API repository (?12)
+### Create a new Open API definition (?12)
 
 ### a. Determine if you would like to install the file globally, (?1), or (?2). <br />
 
@@ -131,7 +131,7 @@ _figure 1_  <br /> <br />
 
 ?11 - Writer says he will use this as an example. It doesn't appear that any example was given. What is this an example of?  Writer didn't explain any steps or provide any context in the example. Needs a screenshot/ diagram/ infographic. 
 
-?12 - I don't feel like this title is accurate. It is only one component of this set of instructions. I feel like _Setting up an Open API Definition_ or _Initializing a New Open API Project_ would be a better fit. 
+?12 - I don't feel like Generating a new Repository was a correct title. It is only one component of this set of instructions. I feel like _Setting up an Open API Definition_ or _Initializing a New Open API Project_ would be a better fit. I went with Generating a New Open API Definition for v.1.
 
 ?13 - If node.js is not the location to install the files, then there should be a note as to why this is required to proceed or where it is used.  
 
