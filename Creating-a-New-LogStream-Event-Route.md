@@ -19,9 +19,9 @@ _figure 1_ <br /> <br />
 
    1. Click the _+Add Route_ button to insert a new route to the end of the group. 
  
-**_OR_**
+**_Or_**
 
-   1. Click on the ellipses to the right of a current route.
+   1. Click on the ellipsis to the right of a current route.
    2. Select the appropriate response: _Insert Route Above_ or _Insert Route Below_.
 
 [Insert image] <br /> 
@@ -54,7 +54,7 @@ _figure 3_ <br /> <br />
    1. Click on the _Commit Logs_ button at the top, right of the page.
    2. Enter a commit message to identify a new route was added. 
    3. Click on the _Commit_ button. 
-      * A _commit successful_ message will appear at the top of the page after it has been committed.
+      * A _commit successful_ message will appear at the top of the page after the commit process has been completed. 
 
 [insert image] <br /> 
 _figure 4_<br /> <br /> 
