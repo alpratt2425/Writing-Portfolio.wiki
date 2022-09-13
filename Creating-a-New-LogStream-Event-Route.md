@@ -1,5 +1,7 @@
 <br /> 
-This guide provides instructions for creating a new route for LogStream events. 
+This guide provides instructions for creating a new route for LogStream events. <br /> <br /> 
+
+_See also_ [How-To: Creating a Route](https://vimeo.com/441166264) video tutorial
 
 
 ***
