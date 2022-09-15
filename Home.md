@@ -2,7 +2,14 @@
 
 ### Welcome to the Writing-Portfolio wiki, home to writing samples, including instructional guides, job aids, and infographics. 
 
-This should be considered a working repo. Documents are created, revised, and possibly deleted to provide quality writing samples by the repo owner and author. 
+This should be considered a working repo. Documents are created, revised, and possibly deleted to provide quality writing samples by the repo owner/ author. 
+
+### About the Author
+
+[Resume](https://github.com/alpratt2425/Writing-Portfolio/blob/main/Wiki%20Resume%20%202022.pdf) <br />
+Top reasons to hire a Technical Writer - coming soon <br />
+[LinkedIn](https://www.linkedin.com/in/amberpratt/)<br /> 
+
 
 ### Documents
 
