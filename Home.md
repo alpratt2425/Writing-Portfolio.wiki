@@ -7,7 +7,8 @@ This should be considered a working repo. Documents are created, revised, and po
 ### About the Author
 
 [Resume](https://github.com/alpratt2425/Writing-Portfolio/blob/main/Wiki%20Resume%20%202022.pdf) <br />
-Top reasons to hire a Technical Writer - coming soon <br />
+[Benefits of technical writing](https://github.com/alpratt2425/Writing-Portfolio/blob/main/Benefits%20of%20technical%20writing.png) <br />
+[Technical Writing Lifecycle](https://github.com/alpratt2425/Writing-Portfolio/blob/main/Technical%20writingv.1.png) <br />
 [LinkedIn](https://www.linkedin.com/in/amberpratt/)<br /> 
 
 
@@ -22,6 +23,6 @@ Top reasons to hire a Technical Writer - coming soon <br />
 ### Infographics
 
 * [API Lifecycle](https://github.com/alpratt2425/Writing-Portfolio/blob/main/API%20Lifecycle%20v.1.png)
-* [Technical Writing Lifecycle](https://github.com/alpratt2425/Writing-Portfolio/blob/main/Technical%20writingv.1.png) 
+
 
 
