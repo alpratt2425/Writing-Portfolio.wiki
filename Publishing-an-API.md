@@ -5,7 +5,7 @@
 
 This guideline provides instructions for publishing an API to a gateway using Postman. 
 
-View how this process fits in the [API Lifecycle](https://github.com/alpratt2425/Writing-Portfolio/blob/main/API%20Lifecycle%20v.1.png). 
+View where this process fits in the [API Lifecycle](https://github.com/alpratt2425/Writing-Portfolio/blob/main/API%20Lifecycle%20v.1.png). 
 
 ***
 ### Instructions
@@ -97,21 +97,26 @@ _figure 2_ <br /><br />
 ### Publish the API 
 **a.** Open the _Publish_ request and on the _Auth_ tab, paste that token after the word "bearer".
 
-<img src="https://user-images.githubusercontent.com/112105251/187543504-6a426a75-ab4f-4986-80a1-a23240e57eb5.png" width="1200" height="300"><br /> 
+<img src="https://user-images.githubusercontent.com/112105251/187543504-6a426a75-ab4f-4986-80a1-a23240e57eb5.png" width="1100" height="300"><br /> 
 _figure 3_ <br /> <br /> 
 
-**b.** Enter the client ID and secret, obtained in Step 2, on the _Headers_ tab.
+**b.** Add the client ID and secret, obtained in Step 2, on the _Headers_ tab.
 
 **c.** Enter the environment in the Request URL. Select either _PROD_ or _PreProd_.
 
    * The environment should match what was used in Step 3.  
 
-**b.** Enter the following information into the request body:
+**d.** Copy the following code block into the request body (see _figure 4_ below):
+   
+   * Enter _true_ if the API has scopes.
+   * Enter _false_ if the API does NOT have scopes. 
+   * Use the table for further directions.
      
+
 ```
         {
-    "apiType": "[internal, public, third party]",
-    "publishingVariable1": "[true or false]"
+    "apiType": ["internal", "public", "third party"],
+    "publishingVariable1": [true or false]
 }
 ```
 
@@ -119,14 +124,14 @@ _figure 3_ <br /> <br />
 
 | If the API is              | Then enter |
 |:---------------------------| :-----------------| 
-|Restricted and accessed only by team members within the network | internal |
-|Restricted and accessed only by parties with a designated partnership  | third party | 
-|Open and externally available to the public <br /> | public |
+|Restricted and accessed only by team members within the network | "internal" |
+|Restricted and accessed only by parties with a designated partnership  | "third party" | 
+|Open and externally available to the public <br /> | "public" |
 
 
-<br /> 
+<br />
 
-<img src="https://user-images.githubusercontent.com/112105251/187543503-f0381d56-869a-4b91-84b8-4b79d3dc0377.png" width="1100" height="350"> <br /> 
+<img src="https://user-images.githubusercontent.com/112105251/191603512-096a974b-fa79-48ab-b19a-ce2022a10e12.png" width="1100" height="350"> <br /> 
 _figure 4_ <br /> <br /> 
 
 
