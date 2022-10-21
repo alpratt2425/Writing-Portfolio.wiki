@@ -7,23 +7,30 @@ This should be considered a working repo. Documents are created, revised, and po
 ### About the Author
 
 [Resume](https://github.com/alpratt2425/Writing-Portfolio/blob/main/Wiki%20Resume%20%202022.pdf) <br />
-[Benefits of technical writing](https://github.com/alpratt2425/Writing-Portfolio/blob/main/Benefits%20of%20technical%20writing.png) <br />
-[Technical Writing Lifecycle](https://github.com/alpratt2425/Writing-Portfolio/blob/main/Technical%20writingv.1.png) <br />
+[Benefits of technical writing](https://github.com/alpratt2425/Writing-Portfolio/blob/main/Benefits%20of%20technical%20writing.png) graphic <br />
+[Technical Writing Lifecycle](https://github.com/alpratt2425/Writing-Portfolio/blob/main/Technical%20writingv.1.png) graphic <br />
 [LinkedIn](https://www.linkedin.com/in/amberpratt/)<br /> 
 
 
-### Documents
+### Technical Documents
 
-* [Publishing an API](https://github.com/alpratt2425/Writing-Portfolio/wiki/Publishing-an-API)
+* [Publishing an API](https://github.com/alpratt2425/Writing-Portfolio/wiki/Publishing-an-API) - Instructions for publishing an API to a generic gateway using a mock Postman collection and guides. 
 
 ### Templates
 
 * [Technical Document Template](https://github.com/alpratt2425/Writing-Portfolio/wiki/Technical-document---sample-template) - This template is an example of how a technical document could look, and it demonstrates my proficiency in Markdown.
 
+### Articles
+
+* [Big Ask. Big Win. A Collaborative Spin](https://github.com/alpratt2425/Writing-Portfolio/blob/main/Big%20Ask%20Big%20Win%20A%20Collective%20Spin.pdf) - A retrospective look at a team's collaborative journey
+* [Resume Righting](https://github.com/alpratt2425/Writing-Portfolio/blob/main/Resume%20Righting.pdf) - Get your resume right with these effective tips
+
+
+### Presentations
+
+* [Let's Talk](https://github.com/alpratt2425/Writing-Portfolio/blob/main/Let's%20Talk.pdf) - A discussion focused on talking about sensitive topics, like race, in the workplace. 
+
 ### Infographics
 
-* [API Lifecycle](https://github.com/alpratt2425/Writing-Portfolio/blob/main/API%20Lifecycle%20v.1.png)
-* [Cloud Run](https://github.com/alpratt2425/Writing-Portfolio/blob/main/Cloud%20Run.png)
-
-
-
+* [API Lifecycle](https://github.com/alpratt2425/Writing-Portfolio/blob/main/API%20Lifecycle%20v.1.png) - A visual representation of both the API provider & consumer journeys 
+* [Cloud Run](https://github.com/alpratt2425/Writing-Portfolio/blob/main/Cloud%20Run.png) - Graphic used to explain how Google's Cloud Run works with Apigee
