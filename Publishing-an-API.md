@@ -1,5 +1,5 @@
 
-**These instructions, Postman Collection, links, and infographics were created as a sample technical writing document. It is in no way intended to demonstrate a true process or violate any copyrights or protected proprietary information.**
+**These instructions, Postman Collection, links, and infographics were created as a sample technical writing document. It is in no way intended to demonstrate a true process or violate any copyrights or protected proprietary information. Some links were redacted for this purpose**
 
 <br /> 
 
