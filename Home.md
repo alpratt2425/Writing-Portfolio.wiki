@@ -1,6 +1,6 @@
 <br />
 
-### Welcome to the Writing-Portfolio wiki, home to writing samples, including instructional guides, job aids, and infographics. 
+### Welcome to my Writing-Portfolio wiki, home to writing samples, including instructional guides, job aids, and infographics. 
 
 This should be considered a working repo. Documents are created, revised, and possibly deleted to provide quality writing samples by the repo owner/ author. 
 
