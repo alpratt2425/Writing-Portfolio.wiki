@@ -18,7 +18,7 @@ This should be considered a working repo. Documents are created, revised, and po
 
 ### Templates
 
-* [Technical Document Template](https://github.com/alpratt2425/Writing-Portfolio/wiki/Technical-document---sample-template) - This template is an example of how a technical document could look, and it demonstrates my proficiency in Markdown.
+* [Technical Document Template]() - This template is an example of how a technical document could look, and it demonstrates my proficiency in Markdown. <br /> (_**Updates coming soon!**_)
 
 ### Articles
 
