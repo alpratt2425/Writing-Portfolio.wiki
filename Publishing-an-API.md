@@ -8,14 +8,14 @@
 
 This guideline provides instructions for publishing an API to a gateway using Postman. It is intended for internal software engineers in the API Domain. 
 
-View where this process fits in the [API Lifecycle](https://github.com/alpratt2425/Writing-Portfolio/blob/main/API%20Lifecycle%20v.1.png). 
+View this process in the [API Lifecycle](https://github.com/alpratt2425/Writing-Portfolio/blob/main/API%20Lifecycle%20v.1.png). 
 
 #### Prerequisites 
 
 Teams that wish to publish their APIs must first:
-1. Register the API on the [API registration portal]().
-2. Complete quality checks for [API standardization]().
-3. Obtain a token through the [Azure process](). 
+1. Confirm the appropriate gateway using the [API registration portal]().
+2. Obtain approval for API name ([see API standardization]()).
+3. Complete required descriptions in OAS documentation ([see API standardization]()). 
 
 ***
 
@@ -23,8 +23,10 @@ Teams that wish to publish their APIs must first:
 
 ### Step 1
 
+Prepare the Open API specification (OAS) documentation.
+
 <details>
-<summary> Preparing the Open API specification (OAS) documentation </summary> 
+<summary> Click for instructions </summary> 
 
 ### Prepare the API's OAS document for publishing.
 **a.** Ensure it meets API quality and security guidelines.
@@ -48,8 +50,10 @@ Teams that wish to publish their APIs must first:
 
 ### Step 2
 
+Register the API.
+
 <details>
-<summary> Registering an API  </summary> 
+<summary> Click for instructions  </summary> 
 
 ### Register the API to receive publishing credentials.
 **a.** Register the API.
@@ -74,11 +78,12 @@ Teams that wish to publish their APIs must first:
 </details> 
 
 
-
 ### Step 3
 
+Obtain a token.
+
 <details>
-<summary> Obtaining a Token </summary> 
+<summary> Click for instructions </summary> 
 
 ### Obtain the token required to publish the API via Postman. 
 
@@ -105,8 +110,10 @@ _figure 2_ <br /><br />
 
 ### Step 4
 
+Publish the API.
+
 <details>
-<summary> Publishing the API  </summary> 
+<summary> Click for instructions </summary> 
 
 ### Publish the API 
 **a.** Open the _Publish_ request and on the _Auth_ tab, paste that token after the word "bearer".
