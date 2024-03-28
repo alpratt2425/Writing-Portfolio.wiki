@@ -1,17 +1,30 @@
 
 **These instructions, Postman Collection, links, and infographics were created as a sample technical writing document. It is in no way intended to demonstrate a true process or violate any copyrights or protected proprietary information. Some links were redacted for this purpose**
 
-<br /> 
+***
 
-This guideline provides instructions for publishing an API to a gateway using Postman. 
+# Publishing an API
+
+
+This guideline provides instructions for publishing an API to a gateway using Postman. It is intended for internal software engineers in the API Domain. 
 
 View where this process fits in the [API Lifecycle](https://github.com/alpratt2425/Writing-Portfolio/blob/main/API%20Lifecycle%20v.1.png). 
 
+#### Prerequisites 
+
+Teams that wish to publish their APIs must first:
+1. Register the API on the [API registration portal]().
+2. Complete quality checks for [API standardization]().
+3. Obtain a token through the [Azure process](). 
+
 ***
-### Instructions
+
+## Instructions
+
+### Step 1
 
 <details>
-<summary> Step 1 - Preparing the Open API specification (OAS) documentation </summary> 
+<summary> Preparing the Open API specification (OAS) documentation </summary> 
 
 ### Prepare the API's OAS document for publishing.
 **a.** Ensure it meets API quality and security guidelines.
@@ -32,10 +45,11 @@ View where this process fits in the [API Lifecycle](https://github.com/alpratt24
 
 </details> 
 
-***
+
+### Step 2
 
 <details>
-<summary> Step 2 - Registering an API  </summary> 
+<summary> Registering an API  </summary> 
 
 ### Register the API to receive publishing credentials.
 **a.** Register the API.
@@ -60,10 +74,11 @@ View where this process fits in the [API Lifecycle](https://github.com/alpratt24
 </details> 
 
 
-***
+
+### Step 3
 
 <details>
-<summary> Step 3 - Obtaining a Token </summary> 
+<summary> Obtaining a Token </summary> 
 
 ### Obtain the token required to publish the API via Postman. 
 
@@ -88,11 +103,10 @@ _figure 2_ <br /><br />
 
 </details> 
 
-
-***
+### Step 4
 
 <details>
-<summary> Step 4 - Publishing the API  </summary> 
+<summary> Publishing the API  </summary> 
 
 ### Publish the API 
 **a.** Open the _Publish_ request and on the _Auth_ tab, paste that token after the word "bearer".
@@ -140,10 +154,10 @@ _figure 4_ <br /> <br />
 
 ***
 
-### Related Documents
+## Resources
+
 <details>
 <summary> Click to view </summary>
-<br /> 
 
 ### Documents
 
@@ -157,15 +171,10 @@ _figure 4_ <br /> <br />
    * [API Lifecycle Infographic](https://github.com/alpratt2425/Writing-Portfolio/blob/main/API%20Lifecycle%20v.1.png)
 
 
-</details>
+### Important Links
 
-***
+* [API Registration portal]()
 
-### User Support & Resources
-
-<details>
-<summary> Click to view </summary>
-<br /> 
 
 ### User Support
 
@@ -177,11 +186,7 @@ All user support requests should be directed to:
 
 **Subject Matter Expert:**
 
-**Author:** ALPRATT2425
-
-### Important Links & Resources
-
-* [API Registration portal]()
+**Author:** A PRATT
 
 
 </details>
@@ -189,23 +194,19 @@ All user support requests should be directed to:
 
 ***
 
-### Version History 
+## Version History 
+
 <details>
 <summary> Click to view </summary>
 <br /> 
 
+### Version History Table
 
-v.1 ALPRATT2425 8/25/22
-
-   * Initial version
-
-v.1.1 ALPRATT2425 8/27/22
-
-   * Step 2 - Updated Portal link with PROD URL.
-
-v.1.2 ALPRATT2425 8/31/22
-
-   * Added link to infographic 
+|Version| Date | Description |Author   | 
+|---    | ---  | ---         | ---     |
+|v.1    | 8/25/22 | Initial version    | A PRATT |
+|v.1.1  | 8/27/22 | Step 2 - Updated Portal link with PROD URL. | A PRATT |
+|v.1.2  | 8/31/22 | Added link to infographic | A PRATT |
 
 </details>
 
