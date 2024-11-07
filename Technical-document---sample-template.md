@@ -144,47 +144,26 @@ Move to **Step 3**
 
 ***
 
-### Related Documents
-<details>
-<summary> Click to view </summary>
-<br /> 
-
-### Lorem Ipsum
-
-   * 
-   * 
-   * 
-
-
-</details>
-
-
-
-***
-
-### User Support
+### Resources 
 
 <details>
 <summary> Click to view </summary>
-<br /> 
+
+### Documents
+
+   * 
+   * 
+   * 
 
 ### User Support
 
 All user support requests should be directed to: 
 
-**User support community channel:**
+   * **User support community channel:**
+   * **Website:**
+   * **Subject Matter Expert:**
+   * **Author:** ALPRATT2425
 
-**Website:**
-
-**Subject Matter Expert:**
-
-**Author:** ALPRATT2425
-
-### Important Resources
-
-*
-*
-* 
 
 </details>
 
