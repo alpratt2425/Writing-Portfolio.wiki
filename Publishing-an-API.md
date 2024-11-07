@@ -92,7 +92,7 @@ Obtain a token.
 **b.** Enter the client ID and secret, obtained in Step 2, on the _Headers_ tab.
 
 <img src="https://user-images.githubusercontent.com/112105251/187543502-3c0d8332-6b30-44d0-a4cd-674e9481e0cf.png" width="1050" height="400"> <br />
-_figure 1_ <br /><br />
+<sub> _figure 1_ - Postman Headers tab </sub> <br /><br />
 
 **c.** Replace "my_variable" with the environment in the Request URL. Select either _PROD_ or _PreProd_.
 
@@ -101,7 +101,7 @@ _figure 1_ <br /><br />
 **e.** Open the _Auth_ tab and copy the token. 
  
 <img src="https://user-images.githubusercontent.com/112105251/187543505-5340278b-6b26-408b-bdbd-c645ebda96dd.png" width="1050" height="400"> <br />
-_figure 2_ <br /><br />
+<sub> _figure 2_ - Postman Token tab </sub> <br /><br />
 
 ### Move to Step 3 to Publish the API 
 
@@ -119,7 +119,7 @@ Publish the API.
 **a.** Open the _Publish_ request and on the _Auth_ tab, paste that token after the word "bearer".
 
 <img src="https://user-images.githubusercontent.com/112105251/187543504-6a426a75-ab4f-4986-80a1-a23240e57eb5.png" width="1100" height="300"><br /> 
-_figure 3_ <br /> <br /> 
+<sub> _figure 3_ - Postman Auth tab </sub><br /> <br /> 
 
 **b.** Add the client ID and secret, obtained in Step 2, on the _Headers_ tab.
 
@@ -153,7 +153,7 @@ _figure 3_ <br /> <br />
 <br />
 
 <img src="https://user-images.githubusercontent.com/112105251/191603512-096a974b-fa79-48ab-b19a-ce2022a10e12.png" width="1100" height="350"> <br /> 
-_figure 4_ <br /> <br /> 
+<sub> _figure 4_ - Request body </sub><br /> <br /> 
 
 
 </details> 
@@ -166,34 +166,24 @@ _figure 4_ <br /> <br />
 <details>
 <summary> Click to view </summary>
 
-### Documents
+### Documents & Resources
 
    * [API Quality Guidelines]()
    * [API Security Guidelines]() 
    * [API Linter Guide]()
    * [_Mock Request_ Postman Collection](https://github.com/alpratt2425/Writing-Portfolio/blob/main/Mock%20Collection.postman_collection.json)
-
-### Infographics   
-
    * [API Lifecycle Infographic](https://github.com/alpratt2425/Writing-Portfolio/blob/main/API%20Lifecycle%20v.1.png)
-
-
-### Important Links
-
-* [API Registration portal]()
+   * [API Registration portal]()
 
 
 ### User Support
 
 All user support requests should be directed to: 
 
-**User support community channel:**
-
-**Website:**
-
-**Subject Matter Expert:**
-
-**Author:** A PRATT
+   * **User support community channel:**
+   * **Website:**
+   * **Subject Matter Expert:**
+   * **Author:** A PRATT
 
 
 </details>
@@ -217,4 +207,3 @@ All user support requests should be directed to:
 
 </details>
 
-***
