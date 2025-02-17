@@ -127,21 +127,21 @@ One or two sentences about the topic
 
 ### Documents
 
-- [Technical Writing Template](/docs/technical-writing/technical-writing-template)
-- [Technical Writing Checklist](/docs/technical-writing/technical-writing-checklist)
-- [Technical Writing Style Guide](https://developer.kroger.com/documentation/doc-resources/technical-documentation/workflow)
+
+- [Technical Writing Checklist]()
+- [Technical Writing Style Guide]()
 - [Basic Markdown writing and formatting for GitHub](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
 ### Office Hours
 
 Thurs: Bi-weekly 1:30-2:00 ET  
-[Add to calendar](https://teams.microsoft.com/l/message/19:9a7fa5aa162e4db1887004bbafe93720@thread.tacv2/1689868026609?tenantId=8331e14a-9134-4288-bf5a-5e2c8412f074&groupId=dc67574d-f0e2-4915-94c0-000a19c8202e&parentMessageId=1689868026609&teamName=Analytics%20Enablement&channelName=Writing%20Support&createdTime=1689868026609&allowXTenantAccess=false)
+[Add to calendar]()
 
 ### Support
 
-**Teams** – [Analytics Enablement Writing Support](https://teams.microsoft.com/l/channel/19%3a9a7fa5aa162e4db1887004bbafe93720%40thread.tacv2/Writing%2520Support?groupId=dc67574d-f0e2-4915-94c0-000a19c8202e&tenantId=8331e14a-9134-4288-bf5a-5e2c8412f074)
+**Teams** – [Writing Support]()
 
-**Email** – AnalyticsEnablementSupport@kroger.com
+**Email** – 
 
 - Subject line - _Writing Support_
 
