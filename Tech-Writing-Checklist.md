@@ -1,4 +1,4 @@
-# Technical Writing Checklist for Technical Documents
+# Writing Checklist for Technical Documents
 
 ## Introduction
 
