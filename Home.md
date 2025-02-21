@@ -45,5 +45,6 @@ Unauthorized use, including plagiarism or any form of misrepresentation of these
 
 * [API Lifecycle](https://github.com/alpratt2425/Writing-Portfolio/blob/main/API%20Lifecycle%20v.1.png) - A visual representation of both the API provider & consumer journeys 
 * [Cloud Run](https://github.com/alpratt2425/Writing-Portfolio/blob/main/Cloud%20Run.png) - Graphic used to explain how Google's Cloud Run works with Apigee
-* [Document Library Discovery]() - Graphic used to present the insights obtained from discovery interviews 
-* [User Validation Interviews]() - Graphic used to present the insights obtained from user validation interviews
+* [Document Library Discovery](https://github.com/alpratt2425/Writing-Portfolio/blob/main/Library%20Discovery.png) - Graphic used to present the insights obtained from discovery interviews 
+* [User Validation Interviews](https://github.com/alpratt2425/Writing-Portfolio/blob/main/User%20Validation.png) - Graphic used to present the insights obtained from user validation interviews
+* [Document Publishing Process](https://github.com/alpratt2425/Writing-Portfolio/blob/main/Publishing%20Process.png)- Educational infographic for the document publishing process at a previous employer
