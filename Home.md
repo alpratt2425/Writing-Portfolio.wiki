@@ -21,7 +21,7 @@ Unauthorized use, including plagiarism or any form of misrepresentation of these
 ### Technical Documents
 
 * [Publishing an API](https://github.com/alpratt2425/Writing-Portfolio/wiki/Publishing-an-API) - Instructions for publishing an API to a generic gateway using a mock Postman collection and guides. 
-* [Publishing a Technical Doc to Portal Library](https://github.com/alpratt2425/Writing-Portfolio/blob/main/Publishing%20a%20Document%20to%20the%20Portal%20Library%201.pdf) - Instructions for publishing a Technical document to the platform portal library. Note: Word was not the final resting place for the document, so the format is missing components. Due to the proprietary nature of where the document was housed, this is the best option to provide a sample.
+* [Publishing a Technical Doc to Portal Library](https://github.com/alpratt2425/Writing-Portfolio/blob/main/Publishing%20a%20Document%20to%20the%20Portal%20Library%201.pdf) - Instructions for publishing a Technical document to the platform portal library. Note: Word was not the final resting place for the document, so the format is missing components. Due to the proprietary nature of where the document is housed, this is the best option to provide a sample.
 
 
 ### Templates
