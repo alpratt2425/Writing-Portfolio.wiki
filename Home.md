@@ -22,6 +22,7 @@ Unauthorized use, including plagiarism or any form of misrepresentation of these
 
 * [Publishing an API](https://github.com/alpratt2425/Writing-Portfolio/wiki/Publishing-an-API) - Instructions for publishing an API to a generic gateway using a mock Postman collection and guides. 
 
+
 ### Templates
 
 * [Technical Document Template](https://github.com/alpratt2425/Writing-Portfolio/wiki/Tech-Writing-Template-1) - This template is an example of how a technical document could look, and it demonstrates my proficiency in Markdown. <br /> (_**Updates coming soon!**_)
@@ -43,4 +44,5 @@ Unauthorized use, including plagiarism or any form of misrepresentation of these
 
 * [API Lifecycle](https://github.com/alpratt2425/Writing-Portfolio/blob/main/API%20Lifecycle%20v.1.png) - A visual representation of both the API provider & consumer journeys 
 * [Cloud Run](https://github.com/alpratt2425/Writing-Portfolio/blob/main/Cloud%20Run.png) - Graphic used to explain how Google's Cloud Run works with Apigee
-* [Document Library Discovery]() Graphic used to present the insights obtained from discovery interviews 
+* [Document Library Discovery]() - Graphic used to present the insights obtained from discovery interviews 
+* [User Validation Interviews]() - Graphic used to present the insights obtained from user validation interviews
