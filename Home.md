@@ -2,7 +2,13 @@
 
 ### Welcome to my Writing-Portfolio wiki, home to writing samples, including instructional guides, job aids, and infographics. 
 
-This should be considered a working repo. Documents are created, revised, and possibly deleted to provide quality writing samples by the repo owner/ author. 
+Disclaimer:
+
+The documents contained within this repository are provided solely for viewing purposes and are intended to accompany job applications as writing samples. These documents are the proprietary intellectual property of Amber Pratt and cannot be shared, reused, or edited without prior consent.
+
+By accessing these documents, you acknowledge that they are for personal reference only and may not be distributed, reproduced, or utilized for any commercial or other purposes without explicit permission. Amber Pratt reserves the right to update, delete, or add documents at any time to maintain the quality and relevance of the writing samples.
+
+Unauthorized use, including plagiarism or any form of misrepresentation of these documents, will be subject to legal action.  
 
 ### About the Author
 
@@ -29,7 +35,8 @@ This should be considered a working repo. Documents are created, revised, and po
 
 ### Presentations
 
-* [Technical Writing Tutorial](https://github.com/alpratt2425/Writing-Portfolio/blob/main/Technical%20Communication.pptx) - Presentation used to kickstart the new Doc writing and publishing process at a previous employer. Due to its size, you will have to download the file from the code tab to view.
+* [Technical Writing Kick Start Meeting](https://github.com/alpratt2425/Writing-Portfolio/blob/main/Technical%20Writing.pptx) - Presentation used to engage product managers in the new Technical Writing Center of Excellence (Part 1). Due to its size, you will have to download the file from the code tab to view (Make sure to turn on presentation mode). 
+* [Technical Writing Tutorial](https://github.com/alpratt2425/Writing-Portfolio/blob/main/Technical%20Communication.pptx) - Presentation used to train product managers on what is and how to write a technical document (Part 2). Due to its size, you will have to download the file from the code tab to view (Make sure to turn on presentation mode).
 * [Let's Talk](https://github.com/alpratt2425/Writing-Portfolio/blob/main/Let's%20Talk.pdf) - A discussion focused on talking about sensitive topics, like race, in the workplace. 
 
 ### Infographics
