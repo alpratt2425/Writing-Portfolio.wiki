@@ -29,6 +29,7 @@ This should be considered a working repo. Documents are created, revised, and po
 
 ### Presentations
 
+* [Technical Writing Tutorial](https://github.com/alpratt2425/Writing-Portfolio/blob/main/Technical%20Communication.pptx) - Presentation used to kickstart the new Doc writing and publishing process at a previous employer. Due to its size, you will have to download the file from the code tab to view.
 * [Let's Talk](https://github.com/alpratt2425/Writing-Portfolio/blob/main/Let's%20Talk.pdf) - A discussion focused on talking about sensitive topics, like race, in the workplace. 
 
 ### Infographics
