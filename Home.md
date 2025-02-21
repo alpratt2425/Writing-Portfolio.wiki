@@ -43,3 +43,4 @@ Unauthorized use, including plagiarism or any form of misrepresentation of these
 
 * [API Lifecycle](https://github.com/alpratt2425/Writing-Portfolio/blob/main/API%20Lifecycle%20v.1.png) - A visual representation of both the API provider & consumer journeys 
 * [Cloud Run](https://github.com/alpratt2425/Writing-Portfolio/blob/main/Cloud%20Run.png) - Graphic used to explain how Google's Cloud Run works with Apigee
+* [Document Library Discovery]() Graphic used to present the insights obtained from discovery interviews 
